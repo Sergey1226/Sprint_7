@@ -1,0 +1,293 @@
+{
+  "uid" : "b1a8273437954620fa374b796ffaacdd",
+  "name" : "behaviors",
+  "children" : [ {
+    "name" : "test_create_courier_success",
+    "uid" : "ca522dbef98b31f8",
+    "parentUid" : "b1a8273437954620fa374b796ffaacdd",
+    "status" : "passed",
+    "time" : {
+      "start" : 1761248219367,
+      "stop" : 1761248220607,
+      "duration" : 1240
+    },
+    "flaky" : false,
+    "parameters" : [ ]
+  }, {
+    "name" : "test_create_duplicate_courier_error",
+    "uid" : "a171991e6f1291aa",
+    "parentUid" : "b1a8273437954620fa374b796ffaacdd",
+    "status" : "passed",
+    "time" : {
+      "start" : 1761248220623,
+      "stop" : 1761248221554,
+      "duration" : 931
+    },
+    "flaky" : false,
+    "parameters" : [ ]
+  }, {
+    "name" : "test_create_courier_missing_required_field[login]",
+    "uid" : "3ed9beb1a61c31e2",
+    "parentUid" : "b1a8273437954620fa374b796ffaacdd",
+    "status" : "passed",
+    "time" : {
+      "start" : 1761248221554,
+      "stop" : 1761248221769,
+      "duration" : 215
+    },
+    "flaky" : false,
+    "parameters" : [ "'login'" ]
+  }, {
+    "name" : "test_create_courier_missing_required_field[password]",
+    "uid" : "c5c6b922ef87d461",
+    "parentUid" : "b1a8273437954620fa374b796ffaacdd",
+    "status" : "passed",
+    "time" : {
+      "start" : 1761248221785,
+      "stop" : 1761248222008,
+      "duration" : 223
+    },
+    "flaky" : false,
+    "parameters" : [ "'password'" ]
+  }, {
+    "name" : "test_create_courier_success_response_code",
+    "uid" : "85502b57ec962a98",
+    "parentUid" : "b1a8273437954620fa374b796ffaacdd",
+    "status" : "passed",
+    "time" : {
+      "start" : 1761248222019,
+      "stop" : 1761248222701,
+      "duration" : 682
+    },
+    "flaky" : false,
+    "parameters" : [ ]
+  }, {
+    "name" : "test_create_courier_success_response_body",
+    "uid" : "33612201d3be94a5",
+    "parentUid" : "b1a8273437954620fa374b796ffaacdd",
+    "status" : "passed",
+    "time" : {
+      "start" : 1761248222701,
+      "stop" : 1761248223737,
+      "duration" : 1036
+    },
+    "flaky" : false,
+    "parameters" : [ ]
+  }, {
+    "name" : "test_create_courier_existing_login_error",
+    "uid" : "f1c3e0e6563f1033",
+    "parentUid" : "b1a8273437954620fa374b796ffaacdd",
+    "status" : "passed",
+    "time" : {
+      "start" : 1761248223753,
+      "stop" : 1761248224634,
+      "duration" : 881
+    },
+    "flaky" : false,
+    "parameters" : [ ]
+  }, {
+    "name" : "test_courier_can_login_success",
+    "uid" : "9a96cff04ba22061",
+    "parentUid" : "b1a8273437954620fa374b796ffaacdd",
+    "status" : "passed",
+    "time" : {
+      "start" : 1761248225110,
+      "stop" : 1761248225307,
+      "duration" : 197
+    },
+    "flaky" : false,
+    "parameters" : [ ]
+  }, {
+    "name" : "test_login_without_login_field_error",
+    "uid" : "3b14dba77edbc77b",
+    "parentUid" : "b1a8273437954620fa374b796ffaacdd",
+    "status" : "passed",
+    "time" : {
+      "start" : 1761248225519,
+      "stop" : 1761248225711,
+      "duration" : 192
+    },
+    "flaky" : false,
+    "parameters" : [ ]
+  }, {
+    "name" : "test_login_without_password_field_error",
+    "uid" : "a89dd14a7539216",
+    "parentUid" : "b1a8273437954620fa374b796ffaacdd",
+    "status" : "passed",
+    "time" : {
+      "start" : 1761248225711,
+      "stop" : 1761248285896,
+      "duration" : 60185
+    },
+    "flaky" : false,
+    "parameters" : [ ]
+  }, {
+    "name" : "test_login_wrong_login_error",
+    "uid" : "250767448bd4ff3f",
+    "parentUid" : "b1a8273437954620fa374b796ffaacdd",
+    "status" : "passed",
+    "time" : {
+      "start" : 1761248286442,
+      "stop" : 1761248286639,
+      "duration" : 197
+    },
+    "flaky" : false,
+    "parameters" : [ ]
+  }, {
+    "name" : "test_login_wrong_password_error",
+    "uid" : "6d3a6f9ba989f8cd",
+    "parentUid" : "b1a8273437954620fa374b796ffaacdd",
+    "status" : "passed",
+    "time" : {
+      "start" : 1761248287301,
+      "stop" : 1761248287521,
+      "duration" : 220
+    },
+    "flaky" : false,
+    "parameters" : [ ]
+  }, {
+    "name" : "test_login_nonexistent_courier_error",
+    "uid" : "efb251e88868a0f4",
+    "parentUid" : "b1a8273437954620fa374b796ffaacdd",
+    "status" : "passed",
+    "time" : {
+      "start" : 1761248287763,
+      "stop" : 1761248287978,
+      "duration" : 215
+    },
+    "flaky" : false,
+    "parameters" : [ ]
+  }, {
+    "name" : "test_successful_login_returns_id",
+    "uid" : "bcb758fead68b4d3",
+    "parentUid" : "b1a8273437954620fa374b796ffaacdd",
+    "status" : "passed",
+    "time" : {
+      "start" : 1761248288438,
+      "stop" : 1761248288664,
+      "duration" : 226
+    },
+    "flaky" : false,
+    "parameters" : [ ]
+  }, {
+    "name" : "test_create_order_with_different_colors[color0]",
+    "uid" : "401e0caef9481ec2",
+    "parentUid" : "b1a8273437954620fa374b796ffaacdd",
+    "status" : "passed",
+    "time" : {
+      "start" : 1761248288904,
+      "stop" : 1761248289121,
+      "duration" : 217
+    },
+    "flaky" : false,
+    "parameters" : [ "['BLACK']" ]
+  }, {
+    "name" : "test_create_order_with_different_colors[color1]",
+    "uid" : "bd5a62d119073e8a",
+    "parentUid" : "b1a8273437954620fa374b796ffaacdd",
+    "status" : "passed",
+    "time" : {
+      "start" : 1761248289137,
+      "stop" : 1761248289362,
+      "duration" : 225
+    },
+    "flaky" : false,
+    "parameters" : [ "['GREY']" ]
+  }, {
+    "name" : "test_create_order_with_different_colors[color2]",
+    "uid" : "cf44296db72eebb4",
+    "parentUid" : "b1a8273437954620fa374b796ffaacdd",
+    "status" : "passed",
+    "time" : {
+      "start" : 1761248289362,
+      "stop" : 1761248289573,
+      "duration" : 211
+    },
+    "flaky" : false,
+    "parameters" : [ "['BLACK', 'GREY']" ]
+  }, {
+    "name" : "test_create_order_with_different_colors[color3]",
+    "uid" : "da35ad70a9d03ab6",
+    "parentUid" : "b1a8273437954620fa374b796ffaacdd",
+    "status" : "passed",
+    "time" : {
+      "start" : 1761248289589,
+      "stop" : 1761248289782,
+      "duration" : 193
+    },
+    "flaky" : false,
+    "parameters" : [ "[]" ]
+  }, {
+    "name" : "test_create_order_with_black_color",
+    "uid" : "3760449bc2576689",
+    "parentUid" : "b1a8273437954620fa374b796ffaacdd",
+    "status" : "passed",
+    "time" : {
+      "start" : 1761248289782,
+      "stop" : 1761248289984,
+      "duration" : 202
+    },
+    "flaky" : false,
+    "parameters" : [ ]
+  }, {
+    "name" : "test_create_order_with_grey_color",
+    "uid" : "e4a2cef9a52e8ee2",
+    "parentUid" : "b1a8273437954620fa374b796ffaacdd",
+    "status" : "passed",
+    "time" : {
+      "start" : 1761248290001,
+      "stop" : 1761248290216,
+      "duration" : 215
+    },
+    "flaky" : false,
+    "parameters" : [ ]
+  }, {
+    "name" : "test_create_order_with_both_colors",
+    "uid" : "9acf9b9f2d73aeda",
+    "parentUid" : "b1a8273437954620fa374b796ffaacdd",
+    "status" : "passed",
+    "time" : {
+      "start" : 1761248290216,
+      "stop" : 1761248290501,
+      "duration" : 285
+    },
+    "flaky" : false,
+    "parameters" : [ ]
+  }, {
+    "name" : "test_create_order_without_color",
+    "uid" : "943c5d297224565a",
+    "parentUid" : "b1a8273437954620fa374b796ffaacdd",
+    "status" : "passed",
+    "time" : {
+      "start" : 1761248290517,
+      "stop" : 1761248290741,
+      "duration" : 224
+    },
+    "flaky" : false,
+    "parameters" : [ ]
+  }, {
+    "name" : "test_create_order_response_contains_track",
+    "uid" : "8cdb0f6d2fd895a5",
+    "parentUid" : "b1a8273437954620fa374b796ffaacdd",
+    "status" : "passed",
+    "time" : {
+      "start" : 1761248290743,
+      "stop" : 1761248290953,
+      "duration" : 210
+    },
+    "flaky" : false,
+    "parameters" : [ ]
+  }, {
+    "name" : "test_get_orders_list_returns_list",
+    "uid" : "60cbc280734d0ff6",
+    "parentUid" : "b1a8273437954620fa374b796ffaacdd",
+    "status" : "passed",
+    "time" : {
+      "start" : 1761248290962,
+      "stop" : 1761248298929,
+      "duration" : 7967
+    },
+    "flaky" : false,
+    "parameters" : [ ]
+  } ]
+}

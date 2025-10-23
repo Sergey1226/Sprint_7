@@ -1,0 +1,55 @@
+{
+  "uid" : "e4a2cef9a52e8ee2",
+  "name" : "test_create_order_with_grey_color",
+  "fullName" : "tests.test_order_creation.TestOrderCreation#test_create_order_with_grey_color",
+  "historyId" : "d28a91126dbb75d57ff460eba96d492f",
+  "time" : {
+    "start" : 1761248290001,
+    "stop" : 1761248290216,
+    "duration" : 215
+  },
+  "status" : "passed",
+  "flaky" : false,
+  "beforeStages" : [ ],
+  "afterStages" : [ ],
+  "labels" : [ {
+    "name" : "parentSuite",
+    "value" : "tests"
+  }, {
+    "name" : "suite",
+    "value" : "test_order_creation"
+  }, {
+    "name" : "subSuite",
+    "value" : "TestOrderCreation"
+  }, {
+    "name" : "host",
+    "value" : "DESKTOP-R7VCIFF"
+  }, {
+    "name" : "thread",
+    "value" : "15592-MainThread"
+  }, {
+    "name" : "framework",
+    "value" : "pytest"
+  }, {
+    "name" : "language",
+    "value" : "cpython3"
+  }, {
+    "name" : "package",
+    "value" : "tests.test_order_creation"
+  }, {
+    "name" : "resultFormat",
+    "value" : "allure2"
+  } ],
+  "parameters" : [ ],
+  "links" : [ ],
+  "hidden" : false,
+  "retry" : false,
+  "extra" : {
+    "severity" : "normal",
+    "retries" : [ ],
+    "categories" : [ ],
+    "tags" : [ ]
+  },
+  "source" : "e4a2cef9a52e8ee2.json",
+  "parameterValues" : [ ]
+}
