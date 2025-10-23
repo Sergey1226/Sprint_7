@@ -1,0 +1,241 @@
+[ {
+  "uid" : "a89dd14a7539216",
+  "name" : "test_login_without_password_field_error",
+  "time" : {
+    "start" : 1761248225711,
+    "stop" : 1761248285896,
+    "duration" : 60185
+  },
+  "status" : "passed",
+  "severity" : "normal"
+}, {
+  "uid" : "da35ad70a9d03ab6",
+  "name" : "test_create_order_with_different_colors[color3]",
+  "time" : {
+    "start" : 1761248289589,
+    "stop" : 1761248289782,
+    "duration" : 193
+  },
+  "status" : "passed",
+  "severity" : "normal"
+}, {
+  "uid" : "9a96cff04ba22061",
+  "name" : "test_courier_can_login_success",
+  "time" : {
+    "start" : 1761248225110,
+    "stop" : 1761248225307,
+    "duration" : 197
+  },
+  "status" : "passed",
+  "severity" : "normal"
+}, {
+  "uid" : "efb251e88868a0f4",
+  "name" : "test_login_nonexistent_courier_error",
+  "time" : {
+    "start" : 1761248287763,
+    "stop" : 1761248287978,
+    "duration" : 215
+  },
+  "status" : "passed",
+  "severity" : "normal"
+}, {
+  "uid" : "60cbc280734d0ff6",
+  "name" : "test_get_orders_list_returns_list",
+  "time" : {
+    "start" : 1761248290962,
+    "stop" : 1761248298929,
+    "duration" : 7967
+  },
+  "status" : "passed",
+  "severity" : "normal"
+}, {
+  "uid" : "250767448bd4ff3f",
+  "name" : "test_login_wrong_login_error",
+  "time" : {
+    "start" : 1761248286442,
+    "stop" : 1761248286639,
+    "duration" : 197
+  },
+  "status" : "passed",
+  "severity" : "normal"
+}, {
+  "uid" : "a171991e6f1291aa",
+  "name" : "test_create_duplicate_courier_error",
+  "time" : {
+    "start" : 1761248220623,
+    "stop" : 1761248221554,
+    "duration" : 931
+  },
+  "status" : "passed",
+  "severity" : "normal"
+}, {
+  "uid" : "9acf9b9f2d73aeda",
+  "name" : "test_create_order_with_both_colors",
+  "time" : {
+    "start" : 1761248290216,
+    "stop" : 1761248290501,
+    "duration" : 285
+  },
+  "status" : "passed",
+  "severity" : "normal"
+}, {
+  "uid" : "85502b57ec962a98",
+  "name" : "test_create_courier_success_response_code",
+  "time" : {
+    "start" : 1761248222019,
+    "stop" : 1761248222701,
+    "duration" : 682
+  },
+  "status" : "passed",
+  "severity" : "normal"
+}, {
+  "uid" : "6d3a6f9ba989f8cd",
+  "name" : "test_login_wrong_password_error",
+  "time" : {
+    "start" : 1761248287301,
+    "stop" : 1761248287521,
+    "duration" : 220
+  },
+  "status" : "passed",
+  "severity" : "normal"
+}, {
+  "uid" : "f1c3e0e6563f1033",
+  "name" : "test_create_courier_existing_login_error",
+  "time" : {
+    "start" : 1761248223753,
+    "stop" : 1761248224634,
+    "duration" : 881
+  },
+  "status" : "passed",
+  "severity" : "normal"
+}, {
+  "uid" : "3760449bc2576689",
+  "name" : "test_create_order_with_black_color",
+  "time" : {
+    "start" : 1761248289782,
+    "stop" : 1761248289984,
+    "duration" : 202
+  },
+  "status" : "passed",
+  "severity" : "normal"
+}, {
+  "uid" : "c5c6b922ef87d461",
+  "name" : "test_create_courier_missing_required_field[password]",
+  "time" : {
+    "start" : 1761248221785,
+    "stop" : 1761248222008,
+    "duration" : 223
+  },
+  "status" : "passed",
+  "severity" : "normal"
+}, {
+  "uid" : "cf44296db72eebb4",
+  "name" : "test_create_order_with_different_colors[color2]",
+  "time" : {
+    "start" : 1761248289362,
+    "stop" : 1761248289573,
+    "duration" : 211
+  },
+  "status" : "passed",
+  "severity" : "normal"
+}, {
+  "uid" : "3b14dba77edbc77b",
+  "name" : "test_login_without_login_field_error",
+  "time" : {
+    "start" : 1761248225519,
+    "stop" : 1761248225711,
+    "duration" : 192
+  },
+  "status" : "passed",
+  "severity" : "normal"
+}, {
+  "uid" : "33612201d3be94a5",
+  "name" : "test_create_courier_success_response_body",
+  "time" : {
+    "start" : 1761248222701,
+    "stop" : 1761248223737,
+    "duration" : 1036
+  },
+  "status" : "passed",
+  "severity" : "normal"
+}, {
+  "uid" : "943c5d297224565a",
+  "name" : "test_create_order_without_color",
+  "time" : {
+    "start" : 1761248290517,
+    "stop" : 1761248290741,
+    "duration" : 224
+  },
+  "status" : "passed",
+  "severity" : "normal"
+}, {
+  "uid" : "8cdb0f6d2fd895a5",
+  "name" : "test_create_order_response_contains_track",
+  "time" : {
+    "start" : 1761248290743,
+    "stop" : 1761248290953,
+    "duration" : 210
+  },
+  "status" : "passed",
+  "severity" : "normal"
+}, {
+  "uid" : "3ed9beb1a61c31e2",
+  "name" : "test_create_courier_missing_required_field[login]",
+  "time" : {
+    "start" : 1761248221554,
+    "stop" : 1761248221769,
+    "duration" : 215
+  },
+  "status" : "passed",
+  "severity" : "normal"
+}, {
+  "uid" : "e4a2cef9a52e8ee2",
+  "name" : "test_create_order_with_grey_color",
+  "time" : {
+    "start" : 1761248290001,
+    "stop" : 1761248290216,
+    "duration" : 215
+  },
+  "status" : "passed",
+  "severity" : "normal"
+}, {
+  "uid" : "401e0caef9481ec2",
+  "name" : "test_create_order_with_different_colors[color0]",
+  "time" : {
+    "start" : 1761248288904,
+    "stop" : 1761248289121,
+    "duration" : 217
+  },
+  "status" : "passed",
+  "severity" : "normal"
+}, {
+  "uid" : "ca522dbef98b31f8",
+  "name" : "test_create_courier_success",
+  "time" : {
+    "start" : 1761248219367,
+    "stop" : 1761248220607,
+    "duration" : 1240
+  },
+  "status" : "passed",
+  "severity" : "normal"
+}, {
+  "uid" : "bd5a62d119073e8a",
+  "name" : "test_create_order_with_different_colors[color1]",
+  "time" : {
+    "start" : 1761248289137,
+    "stop" : 1761248289362,
+    "duration" : 225
+  },
+  "status" : "passed",
+  "severity" : "normal"
+}, {
+  "uid" : "bcb758fead68b4d3",
+  "name" : "test_successful_login_returns_id",
+  "time" : {
+    "start" : 1761248288438,
+    "stop" : 1761248288664,
+    "duration" : 226
+  },
+  "status" : "passed",
+  "severity" : "normal"
+} ]

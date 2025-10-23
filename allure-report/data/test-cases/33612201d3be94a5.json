@@ -1,0 +1,55 @@
+{
+  "uid" : "33612201d3be94a5",
+  "name" : "test_create_courier_success_response_body",
+  "fullName" : "tests.test_courier_creation.TestCreateCourier#test_create_courier_success_response_body",
+  "historyId" : "dede01dce94a8533ca645b31d65e5e2b",
+  "time" : {
+    "start" : 1761248222701,
+    "stop" : 1761248223737,
+    "duration" : 1036
+  },
+  "status" : "passed",
+  "flaky" : false,
+  "beforeStages" : [ ],
+  "afterStages" : [ ],
+  "labels" : [ {
+    "name" : "parentSuite",
+    "value" : "tests"
+  }, {
+    "name" : "suite",
+    "value" : "test_courier_creation"
+  }, {
+    "name" : "subSuite",
+    "value" : "TestCreateCourier"
+  }, {
+    "name" : "host",
+    "value" : "DESKTOP-R7VCIFF"
+  }, {
+    "name" : "thread",
+    "value" : "15592-MainThread"
+  }, {
+    "name" : "framework",
+    "value" : "pytest"
+  }, {
+    "name" : "language",
+    "value" : "cpython3"
+  }, {
+    "name" : "package",
+    "value" : "tests.test_courier_creation"
+  }, {
+    "name" : "resultFormat",
+    "value" : "allure2"
+  } ],
+  "parameters" : [ ],
+  "links" : [ ],
+  "hidden" : false,
+  "retry" : false,
+  "extra" : {
+    "severity" : "normal",
+    "retries" : [ ],
+    "categories" : [ ],
+    "tags" : [ ]
+  },
+  "source" : "33612201d3be94a5.json",
+  "parameterValues" : [ ]
+}

@@ -1,0 +1,85 @@
+{
+  "uid" : "250767448bd4ff3f",
+  "name" : "test_login_wrong_login_error",
+  "fullName" : "tests.test_courier_login.TestCourierLogin#test_login_wrong_login_error",
+  "historyId" : "c804589d3a66cff32135425b66d8f38b",
+  "time" : {
+    "start" : 1761248286442,
+    "stop" : 1761248286639,
+    "duration" : 197
+  },
+  "status" : "passed",
+  "flaky" : false,
+  "beforeStages" : [ {
+    "name" : "create_and_delete_courier",
+    "time" : {
+      "start" : 1761248285919,
+      "stop" : 1761248286442,
+      "duration" : 523
+    },
+    "status" : "passed",
+    "steps" : [ ],
+    "attachments" : [ ],
+    "parameters" : [ ],
+    "hasContent" : false,
+    "stepsCount" : 0,
+    "shouldDisplayMessage" : false,
+    "attachmentsCount" : 0
+  } ],
+  "afterStages" : [ {
+    "name" : "create_and_delete_courier::0",
+    "time" : {
+      "start" : 1761248286652,
+      "stop" : 1761248286865,
+      "duration" : 213
+    },
+    "status" : "passed",
+    "steps" : [ ],
+    "attachments" : [ ],
+    "parameters" : [ ],
+    "hasContent" : false,
+    "stepsCount" : 0,
+    "shouldDisplayMessage" : false,
+    "attachmentsCount" : 0
+  } ],
+  "labels" : [ {
+    "name" : "parentSuite",
+    "value" : "tests"
+  }, {
+    "name" : "suite",
+    "value" : "test_courier_login"
+  }, {
+    "name" : "subSuite",
+    "value" : "TestCourierLogin"
+  }, {
+    "name" : "host",
+    "value" : "DESKTOP-R7VCIFF"
+  }, {
+    "name" : "thread",
+    "value" : "15592-MainThread"
+  }, {
+    "name" : "framework",
+    "value" : "pytest"
+  }, {
+    "name" : "language",
+    "value" : "cpython3"
+  }, {
+    "name" : "package",
+    "value" : "tests.test_courier_login"
+  }, {
+    "name" : "resultFormat",
+    "value" : "allure2"
+  } ],
+  "parameters" : [ ],
+  "links" : [ ],
+  "hidden" : false,
+  "retry" : false,
+  "extra" : {
+    "severity" : "normal",
+    "retries" : [ ],
+    "categories" : [ ],
+    "tags" : [ ]
+  },
+  "source" : "250767448bd4ff3f.json",
+  "parameterValues" : [ ]
+}

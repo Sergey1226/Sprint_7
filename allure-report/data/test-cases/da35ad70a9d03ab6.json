@@ -1,0 +1,60 @@
+{
+  "uid" : "da35ad70a9d03ab6",
+  "name" : "test_create_order_with_different_colors[color3]",
+  "fullName" : "tests.test_order_creation.TestOrderCreation#test_create_order_with_different_colors",
+  "historyId" : "7b50694cf4e25a70bcc014266ac7ec22",
+  "time" : {
+    "start" : 1761248289589,
+    "stop" : 1761248289782,
+    "duration" : 193
+  },
+  "description" : "Создание заказа с разными вариантами цветов",
+  "descriptionHtml" : "<p>Создание заказа с разными вариантами цветов</p>\n",
+  "status" : "passed",
+  "flaky" : false,
+  "beforeStages" : [ ],
+  "afterStages" : [ ],
+  "labels" : [ {
+    "name" : "parentSuite",
+    "value" : "tests"
+  }, {
+    "name" : "suite",
+    "value" : "test_order_creation"
+  }, {
+    "name" : "subSuite",
+    "value" : "TestOrderCreation"
+  }, {
+    "name" : "host",
+    "value" : "DESKTOP-R7VCIFF"
+  }, {
+    "name" : "thread",
+    "value" : "15592-MainThread"
+  }, {
+    "name" : "framework",
+    "value" : "pytest"
+  }, {
+    "name" : "language",
+    "value" : "cpython3"
+  }, {
+    "name" : "package",
+    "value" : "tests.test_order_creation"
+  }, {
+    "name" : "resultFormat",
+    "value" : "allure2"
+  } ],
+  "parameters" : [ {
+    "name" : "color",
+    "value" : "[]"
+  } ],
+  "links" : [ ],
+  "hidden" : false,
+  "retry" : false,
+  "extra" : {
+    "severity" : "normal",
+    "retries" : [ ],
+    "categories" : [ ],
+    "tags" : [ ]
+  },
+  "source" : "da35ad70a9d03ab6.json",
+  "parameterValues" : [ "[]" ]
+}

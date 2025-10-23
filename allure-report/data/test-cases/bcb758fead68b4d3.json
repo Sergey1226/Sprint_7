@@ -1,0 +1,85 @@
+{
+  "uid" : "bcb758fead68b4d3",
+  "name" : "test_successful_login_returns_id",
+  "fullName" : "tests.test_courier_login.TestCourierLogin#test_successful_login_returns_id",
+  "historyId" : "8ee07f4cbe41047e0c81a38b558440c6",
+  "time" : {
+    "start" : 1761248288438,
+    "stop" : 1761248288664,
+    "duration" : 226
+  },
+  "status" : "passed",
+  "flaky" : false,
+  "beforeStages" : [ {
+    "name" : "create_and_delete_courier",
+    "time" : {
+      "start" : 1761248287978,
+      "stop" : 1761248288438,
+      "duration" : 460
+    },
+    "status" : "passed",
+    "steps" : [ ],
+    "attachments" : [ ],
+    "parameters" : [ ],
+    "hasContent" : false,
+    "stepsCount" : 0,
+    "shouldDisplayMessage" : false,
+    "attachmentsCount" : 0
+  } ],
+  "afterStages" : [ {
+    "name" : "create_and_delete_courier::0",
+    "time" : {
+      "start" : 1761248288664,
+      "stop" : 1761248288904,
+      "duration" : 240
+    },
+    "status" : "passed",
+    "steps" : [ ],
+    "attachments" : [ ],
+    "parameters" : [ ],
+    "hasContent" : false,
+    "stepsCount" : 0,
+    "shouldDisplayMessage" : false,
+    "attachmentsCount" : 0
+  } ],
+  "labels" : [ {
+    "name" : "parentSuite",
+    "value" : "tests"
+  }, {
+    "name" : "suite",
+    "value" : "test_courier_login"
+  }, {
+    "name" : "subSuite",
+    "value" : "TestCourierLogin"
+  }, {
+    "name" : "host",
+    "value" : "DESKTOP-R7VCIFF"
+  }, {
+    "name" : "thread",
+    "value" : "15592-MainThread"
+  }, {
+    "name" : "framework",
+    "value" : "pytest"
+  }, {
+    "name" : "language",
+    "value" : "cpython3"
+  }, {
+    "name" : "package",
+    "value" : "tests.test_courier_login"
+  }, {
+    "name" : "resultFormat",
+    "value" : "allure2"
+  } ],
+  "parameters" : [ ],
+  "links" : [ ],
+  "hidden" : false,
+  "retry" : false,
+  "extra" : {
+    "severity" : "normal",
+    "retries" : [ ],
+    "categories" : [ ],
+    "tags" : [ ]
+  },
+  "source" : "bcb758fead68b4d3.json",
+  "parameterValues" : [ ]
+}

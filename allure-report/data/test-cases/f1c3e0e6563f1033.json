@@ -1,0 +1,55 @@
+{
+  "uid" : "f1c3e0e6563f1033",
+  "name" : "test_create_courier_existing_login_error",
+  "fullName" : "tests.test_courier_creation.TestCreateCourier#test_create_courier_existing_login_error",
+  "historyId" : "ec265ac069243ada567216260cb282ee",
+  "time" : {
+    "start" : 1761248223753,
+    "stop" : 1761248224634,
+    "duration" : 881
+  },
+  "status" : "passed",
+  "flaky" : false,
+  "beforeStages" : [ ],
+  "afterStages" : [ ],
+  "labels" : [ {
+    "name" : "parentSuite",
+    "value" : "tests"
+  }, {
+    "name" : "suite",
+    "value" : "test_courier_creation"
+  }, {
+    "name" : "subSuite",
+    "value" : "TestCreateCourier"
+  }, {
+    "name" : "host",
+    "value" : "DESKTOP-R7VCIFF"
+  }, {
+    "name" : "thread",
+    "value" : "15592-MainThread"
+  }, {
+    "name" : "framework",
+    "value" : "pytest"
+  }, {
+    "name" : "language",
+    "value" : "cpython3"
+  }, {
+    "name" : "package",
+    "value" : "tests.test_courier_creation"
+  }, {
+    "name" : "resultFormat",
+    "value" : "allure2"
+  } ],
+  "parameters" : [ ],
+  "links" : [ ],
+  "hidden" : false,
+  "retry" : false,
+  "extra" : {
+    "severity" : "normal",
+    "retries" : [ ],
+    "categories" : [ ],
+    "tags" : [ ]
+  },
+  "source" : "f1c3e0e6563f1033.json",
+  "parameterValues" : [ ]
+}
